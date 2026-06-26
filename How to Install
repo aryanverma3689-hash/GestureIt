@@ -1,0 +1,9 @@
+These are the 4 simple instructions to install it:
+
+Unzip the GestureIt_v1.zip file somewhere safe on your computer (like your Documents folder).
+Open Google Chrome (or Edge/Brave) and go to chrome://extensions/.
+In the top right corner, toggle the switch that says "Developer mode" to ON.
+In the top left corner, click the "Load unpacked" button and select the unzipped dist folder.
+
+The extension will instantly appear in their browser and work perfectly!
+
